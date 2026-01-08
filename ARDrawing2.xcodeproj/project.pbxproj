@@ -1,0 +1,1009 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		561C5C0C2DA26369004D8A2F /* PWService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C0B2DA26369004D8A2F /* PWService.swift */; };
+		561C5C0E2DA2637A004D8A2F /* RemoteConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C0D2DA2637A004D8A2F /* RemoteConfig.swift */; };
+		561C5C142DA263C1004D8A2F /* ARDOnboardingAssembler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C102DA263C1004D8A2F /* ARDOnboardingAssembler.swift */; };
+		561C5C152DA263C1004D8A2F /* ARDOnboardingVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C122DA263C1004D8A2F /* ARDOnboardingVC.swift */; };
+		561C5C162DA263C1004D8A2F /* ARDOnboardingRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C112DA263C1004D8A2F /* ARDOnboardingRouter.swift */; };
+		561C5C172DA263C1004D8A2F /* ARDOnboardingVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C132DA263C1004D8A2F /* ARDOnboardingVM.swift */; };
+		561C5C1A2DA26411004D8A2F /* ARDPageControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C192DA26411004D8A2F /* ARDPageControl.swift */; };
+		561C5C1C2DA264A6004D8A2F /* ARDOnboardingButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C1B2DA264A6004D8A2F /* ARDOnboardingButton.swift */; };
+		561C5C1E2DA26CC0004D8A2F /* OB1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C1D2DA26CC0004D8A2F /* OB1.swift */; };
+		561C5C212DA26E9D004D8A2F /* OB2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C202DA26E9D004D8A2F /* OB2.swift */; };
+		561C5C232DA26EBB004D8A2F /* OB3.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C222DA26EBB004D8A2F /* OB3.swift */; };
+		561C5C292DA2AD60004D8A2F /* ARDPaywallAssembler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C252DA2AD60004D8A2F /* ARDPaywallAssembler.swift */; };
+		561C5C2A2DA2AD60004D8A2F /* ARDPaywallVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C272DA2AD60004D8A2F /* ARDPaywallVC.swift */; };
+		561C5C2B2DA2AD60004D8A2F /* ARDPaywallVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C282DA2AD60004D8A2F /* ARDPaywallVM.swift */; };
+		561C5C2C2DA2AD60004D8A2F /* ARDPaywallRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C262DA2AD60004D8A2F /* ARDPaywallRouter.swift */; };
+		561C5C2F2DA2AF3F004D8A2F /* ARDPaywallSwitch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C2E2DA2AF3F004D8A2F /* ARDPaywallSwitch.swift */; };
+		561C5C322DA2B4E8004D8A2F /* ParametrsKeeper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561C5C312DA2B4E8004D8A2F /* ParametrsKeeper.swift */; };
+		568344CB2D9D5F9E00752DBE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 568344C32D9D5F9E00752DBE /* Assets.xcassets */; };
+		568344CD2D9D5F9E00752DBE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 568344C62D9D5F9E00752DBE /* LaunchScreen.storyboard */; };
+		568344CE2D9D5F9E00752DBE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568344C12D9D5F9E00752DBE /* AppDelegate.swift */; };
+		568344CF2D9D5F9E00752DBE /* ARDrawing2.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 568344C22D9D5F9E00752DBE /* ARDrawing2.xcdatamodeld */; };
+		568344D02D9D5F9E00752DBE /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568344C72D9D5F9E00752DBE /* SceneDelegate.swift */; };
+		568344DA2D9D623400752DBE /* Epilogue-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 568344D62D9D623400752DBE /* Epilogue-Bold.ttf */; };
+		568344DB2D9D623400752DBE /* Epilogue-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 568344D72D9D623400752DBE /* Epilogue-Medium.ttf */; };
+		568344DC2D9D623400752DBE /* Epilogue-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 568344D82D9D623400752DBE /* Epilogue-Regular.ttf */; };
+		568344DD2D9D623400752DBE /* Epilogue-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 568344D92D9D623400752DBE /* Epilogue-SemiBold.ttf */; };
+		568344DF2D9D625200752DBE /* UIFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568344DE2D9D625200752DBE /* UIFont.swift */; };
+		568344E12D9D6D2600752DBE /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568344E02D9D6D2600752DBE /* AppRouter.swift */; };
+		568344E82D9D721500752DBE /* ARDTabBarRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568344E52D9D721500752DBE /* ARDTabBarRouter.swift */; };
+		568344E92D9D721500752DBE /* ARDTabBarAssembler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568344E42D9D721500752DBE /* ARDTabBarAssembler.swift */; };
+		568344EA2D9D721500752DBE /* ARDTabBarVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568344E62D9D721500752DBE /* ARDTabBarVC.swift */; };
+		568344EB2D9D721500752DBE /* ARDTabBarVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568344E72D9D721500752DBE /* ARDTabBarVM.swift */; };
+		568344EE2D9D725100752DBE /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 568344ED2D9D725100752DBE /* SnapKit */; };
+		568344F12D9D72A100752DBE /* ARDCustomTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568344F02D9D72A100752DBE /* ARDCustomTabBar.swift */; };
+		568344F42D9D745100752DBE /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568344F32D9D745100752DBE /* Extensions.swift */; };
+		568345BD2D9D88D100752DBE /* ARDSketchesVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345BC2D9D88D100752DBE /* ARDSketchesVM.swift */; };
+		568345BE2D9D88D100752DBE /* ARDSketchesVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345BB2D9D88D100752DBE /* ARDSketchesVC.swift */; };
+		568345BF2D9D88D100752DBE /* ARDSketchesAssembler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345B92D9D88D100752DBE /* ARDSketchesAssembler.swift */; };
+		568345C02D9D88D100752DBE /* ARDSketchesRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345BA2D9D88D100752DBE /* ARDSketchesRouter.swift */; };
+		568345C52D9D88E800752DBE /* ARDFavoritesVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345C42D9D88E800752DBE /* ARDFavoritesVM.swift */; };
+		568345C62D9D88E800752DBE /* ARDFavoritesAssembler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345C12D9D88E800752DBE /* ARDFavoritesAssembler.swift */; };
+		568345C72D9D88E800752DBE /* ARDFavoritesVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345C32D9D88E800752DBE /* ARDFavoritesVC.swift */; };
+		568345C82D9D88E800752DBE /* ARDFavoritesRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345C22D9D88E800752DBE /* ARDFavoritesRouter.swift */; };
+		568345CC2D9D893900752DBE /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 568345CA2D9D893900752DBE /* Localizable.strings */; };
+		568345CE2D9D895100752DBE /* Localizable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345CD2D9D895100752DBE /* Localizable.swift */; };
+		568345D12D9D9CD200752DBE /* CategoriesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345D02D9D9CD200752DBE /* CategoriesView.swift */; };
+		568345D32D9D9D7200752DBE /* CategoriesViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345D22D9D9D7200752DBE /* CategoriesViewCell.swift */; };
+		568345D62D9D9F6200752DBE /* SketchCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345D52D9D9F6200752DBE /* SketchCategory.swift */; };
+		568345D82D9E586200752DBE /* Sketch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345D72D9E586200752DBE /* Sketch.swift */; };
+		568345DA2D9E6BBC00752DBE /* DrawDuration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345D92D9E6BBC00752DBE /* DrawDuration.swift */; };
+		568345DC2D9E8BE300752DBE /* SketchCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345DB2D9E8BE300752DBE /* SketchCell.swift */; };
+		568345E82D9EA2AB00752DBE /* CoreDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345E72D9EA2AB00752DBE /* CoreDataService.swift */; };
+		568345F62D9EB2E800752DBE /* SketchesStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345F52D9EB2E800752DBE /* SketchesStorage.swift */; };
+		568345F92D9EB37A00752DBE /* ImagesStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345F82D9EB37A00752DBE /* ImagesStorage.swift */; };
+		568345FC2D9EB3C100752DBE /* SketchesWorker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345FB2D9EB3C100752DBE /* SketchesWorker.swift */; };
+		568346022D9EB6BE00752DBE /* ARDCameraPreviewRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345FF2D9EB6BE00752DBE /* ARDCameraPreviewRouter.swift */; };
+		568346032D9EB6BE00752DBE /* ARDCameraPreviewVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568346002D9EB6BE00752DBE /* ARDCameraPreviewVC.swift */; };
+		568346042D9EB6BE00752DBE /* ARDCameraPreviewAssembler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568345FE2D9EB6BE00752DBE /* ARDCameraPreviewAssembler.swift */; };
+		568346052D9EB6BE00752DBE /* ARDCameraPreviewVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568346012D9EB6BE00752DBE /* ARDCameraPreviewVM.swift */; };
+		568346072D9ED95D00752DBE /* SketchType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568346062D9ED95D00752DBE /* SketchType.swift */; };
+		5683460E2D9EDAAC00752DBE /* SketchMO+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5683460C2D9EDAAC00752DBE /* SketchMO+CoreDataClass.swift */; };
+		5683460F2D9EDAAC00752DBE /* SketchMO+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5683460D2D9EDAAC00752DBE /* SketchMO+CoreDataProperties.swift */; };
+		568346122D9EE47000752DBE /* CameraPreviewTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568346112D9EE47000752DBE /* CameraPreviewTabBar.swift */; };
+		568346142D9EE4BA00752DBE /* ARDBarButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568346132D9EE4BA00752DBE /* ARDBarButton.swift */; };
+		568346162D9EF93100752DBE /* ToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568346152D9EF93100752DBE /* ToolsView.swift */; };
+		568346182D9F9D6000752DBE /* GridControlsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568346172D9F9D6000752DBE /* GridControlsView.swift */; };
+		5683461A2D9FFBC000752DBE /* TopContolPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568346192D9FFBC000752DBE /* TopContolPanel.swift */; };
+		568346202DA01A8100752DBE /* ARDCanvasPreviewAssembler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5683461C2DA01A8100752DBE /* ARDCanvasPreviewAssembler.swift */; };
+		568346212DA01A8100752DBE /* ARDCanvasPreviewVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5683461F2DA01A8100752DBE /* ARDCanvasPreviewVM.swift */; };
+		568346222DA01A8100752DBE /* ARDCanvasPreviewVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5683461E2DA01A8100752DBE /* ARDCanvasPreviewVC.swift */; };
+		568346232DA01A8100752DBE /* ARDCanvasPreviewRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5683461D2DA01A8100752DBE /* ARDCanvasPreviewRouter.swift */; };
+		568346262DA0223800752DBE /* CanvasPreviewTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568346252DA0223800752DBE /* CanvasPreviewTabBar.swift */; };
+		568346282DA0243700752DBE /* CanvasTopControlPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 568346272DA0243700752DBE /* CanvasTopControlPanel.swift */; };
+		5683462E2DA02B1D00752DBE /* ARDPreviewAssembler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5683462A2DA02B1D00752DBE /* ARDPreviewAssembler.swift */; };
+		5683462F2DA02B1D00752DBE /* ARDPreviewRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5683462B2DA02B1D00752DBE /* ARDPreviewRouter.swift */; };
+		568346302DA02B1D00752DBE /* ARDPreviewVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5683462C2DA02B1D00752DBE /* ARDPreviewVC.swift */; };
+		568346312DA02B1D00752DBE /* ARDPreviewVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5683462D2DA02B1D00752DBE /* ARDPreviewVM.swift */; };
+		568369D82DA3CDAD008516A9 /* ApphudSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 568369D72DA3CDAD008516A9 /* ApphudSDK */; };
+		56A20EFF2DA15AF500A73F3A /* SegmentControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A20EFE2DA15AF500A73F3A /* SegmentControl.swift */; };
+		56A20F012DA1639400A73F3A /* FavoritePlaceholder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A20F002DA1639400A73F3A /* FavoritePlaceholder.swift */; };
+		56A20F072DA17A4A00A73F3A /* ARDSettingsAssembler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A20F032DA17A4A00A73F3A /* ARDSettingsAssembler.swift */; };
+		56A20F082DA17A4A00A73F3A /* ARDSettingsVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A20F062DA17A4A00A73F3A /* ARDSettingsVM.swift */; };
+		56A20F092DA17A4A00A73F3A /* ARDSettingsVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A20F052DA17A4A00A73F3A /* ARDSettingsVC.swift */; };
+		56A20F0A2DA17A4A00A73F3A /* ARDSettingsRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A20F042DA17A4A00A73F3A /* ARDSettingsRouter.swift */; };
+		56A20F0D2DA17A8400A73F3A /* SettingsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A20F0C2DA17A8400A73F3A /* SettingsCell.swift */; };
+		56A20F0F2DA17AE700A73F3A /* SettingsItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A20F0E2DA17AE700A73F3A /* SettingsItem.swift */; };
+		56A20F112DA1832B00A73F3A /* AppConstance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A20F102DA1832B00A73F3A /* AppConstance.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		561C5C0B2DA26369004D8A2F /* PWService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PWService.swift; sourceTree = "<group>"; };
+		561C5C0D2DA2637A004D8A2F /* RemoteConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteConfig.swift; sourceTree = "<group>"; };
+		561C5C102DA263C1004D8A2F /* ARDOnboardingAssembler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDOnboardingAssembler.swift; sourceTree = "<group>"; };
+		561C5C112DA263C1004D8A2F /* ARDOnboardingRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDOnboardingRouter.swift; sourceTree = "<group>"; };
+		561C5C122DA263C1004D8A2F /* ARDOnboardingVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDOnboardingVC.swift; sourceTree = "<group>"; };
+		561C5C132DA263C1004D8A2F /* ARDOnboardingVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDOnboardingVM.swift; sourceTree = "<group>"; };
+		561C5C192DA26411004D8A2F /* ARDPageControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDPageControl.swift; sourceTree = "<group>"; };
+		561C5C1B2DA264A6004D8A2F /* ARDOnboardingButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDOnboardingButton.swift; sourceTree = "<group>"; };
+		561C5C1D2DA26CC0004D8A2F /* OB1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OB1.swift; sourceTree = "<group>"; };
+		561C5C202DA26E9D004D8A2F /* OB2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OB2.swift; sourceTree = "<group>"; };
+		561C5C222DA26EBB004D8A2F /* OB3.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OB3.swift; sourceTree = "<group>"; };
+		561C5C252DA2AD60004D8A2F /* ARDPaywallAssembler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDPaywallAssembler.swift; sourceTree = "<group>"; };
+		561C5C262DA2AD60004D8A2F /* ARDPaywallRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDPaywallRouter.swift; sourceTree = "<group>"; };
+		561C5C272DA2AD60004D8A2F /* ARDPaywallVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDPaywallVC.swift; sourceTree = "<group>"; };
+		561C5C282DA2AD60004D8A2F /* ARDPaywallVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDPaywallVM.swift; sourceTree = "<group>"; };
+		561C5C2E2DA2AF3F004D8A2F /* ARDPaywallSwitch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDPaywallSwitch.swift; sourceTree = "<group>"; };
+		561C5C312DA2B4E8004D8A2F /* ParametrsKeeper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParametrsKeeper.swift; sourceTree = "<group>"; };
+		568344A62D9D5F2200752DBE /* ARDrawing2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ARDrawing2.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		568344C12D9D5F9E00752DBE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		568344C32D9D5F9E00752DBE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		568344C42D9D5F9E00752DBE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		568344C52D9D5F9E00752DBE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		568344C72D9D5F9E00752DBE /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		568344CA2D9D5F9E00752DBE /* ARDrawing2.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = ARDrawing2.xcdatamodel; sourceTree = "<group>"; };
+		568344D62D9D623400752DBE /* Epilogue-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Epilogue-Bold.ttf"; sourceTree = "<group>"; };
+		568344D72D9D623400752DBE /* Epilogue-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Epilogue-Medium.ttf"; sourceTree = "<group>"; };
+		568344D82D9D623400752DBE /* Epilogue-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Epilogue-Regular.ttf"; sourceTree = "<group>"; };
+		568344D92D9D623400752DBE /* Epilogue-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Epilogue-SemiBold.ttf"; sourceTree = "<group>"; };
+		568344DE2D9D625200752DBE /* UIFont.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIFont.swift; sourceTree = "<group>"; };
+		568344E02D9D6D2600752DBE /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		568344E42D9D721500752DBE /* ARDTabBarAssembler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDTabBarAssembler.swift; sourceTree = "<group>"; };
+		568344E52D9D721500752DBE /* ARDTabBarRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDTabBarRouter.swift; sourceTree = "<group>"; };
+		568344E62D9D721500752DBE /* ARDTabBarVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDTabBarVC.swift; sourceTree = "<group>"; };
+		568344E72D9D721500752DBE /* ARDTabBarVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDTabBarVM.swift; sourceTree = "<group>"; };
+		568344F02D9D72A100752DBE /* ARDCustomTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDCustomTabBar.swift; sourceTree = "<group>"; };
+		568344F32D9D745100752DBE /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		568345B92D9D88D100752DBE /* ARDSketchesAssembler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDSketchesAssembler.swift; sourceTree = "<group>"; };
+		568345BA2D9D88D100752DBE /* ARDSketchesRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDSketchesRouter.swift; sourceTree = "<group>"; };
+		568345BB2D9D88D100752DBE /* ARDSketchesVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDSketchesVC.swift; sourceTree = "<group>"; };
+		568345BC2D9D88D100752DBE /* ARDSketchesVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDSketchesVM.swift; sourceTree = "<group>"; };
+		568345C12D9D88E800752DBE /* ARDFavoritesAssembler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDFavoritesAssembler.swift; sourceTree = "<group>"; };
+		568345C22D9D88E800752DBE /* ARDFavoritesRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDFavoritesRouter.swift; sourceTree = "<group>"; };
+		568345C32D9D88E800752DBE /* ARDFavoritesVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDFavoritesVC.swift; sourceTree = "<group>"; };
+		568345C42D9D88E800752DBE /* ARDFavoritesVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDFavoritesVM.swift; sourceTree = "<group>"; };
+		568345CB2D9D893900752DBE /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		568345CD2D9D895100752DBE /* Localizable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Localizable.swift; sourceTree = "<group>"; };
+		568345D02D9D9CD200752DBE /* CategoriesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriesView.swift; sourceTree = "<group>"; };
+		568345D22D9D9D7200752DBE /* CategoriesViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriesViewCell.swift; sourceTree = "<group>"; };
+		568345D52D9D9F6200752DBE /* SketchCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SketchCategory.swift; sourceTree = "<group>"; };
+		568345D72D9E586200752DBE /* Sketch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sketch.swift; sourceTree = "<group>"; };
+		568345D92D9E6BBC00752DBE /* DrawDuration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawDuration.swift; sourceTree = "<group>"; };
+		568345DB2D9E8BE300752DBE /* SketchCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SketchCell.swift; sourceTree = "<group>"; };
+		568345E72D9EA2AB00752DBE /* CoreDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataService.swift; sourceTree = "<group>"; };
+		568345F52D9EB2E800752DBE /* SketchesStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SketchesStorage.swift; sourceTree = "<group>"; };
+		568345F82D9EB37A00752DBE /* ImagesStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagesStorage.swift; sourceTree = "<group>"; };
+		568345FB2D9EB3C100752DBE /* SketchesWorker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SketchesWorker.swift; sourceTree = "<group>"; };
+		568345FE2D9EB6BE00752DBE /* ARDCameraPreviewAssembler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDCameraPreviewAssembler.swift; sourceTree = "<group>"; };
+		568345FF2D9EB6BE00752DBE /* ARDCameraPreviewRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDCameraPreviewRouter.swift; sourceTree = "<group>"; };
+		568346002D9EB6BE00752DBE /* ARDCameraPreviewVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDCameraPreviewVC.swift; sourceTree = "<group>"; };
+		568346012D9EB6BE00752DBE /* ARDCameraPreviewVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDCameraPreviewVM.swift; sourceTree = "<group>"; };
+		568346062D9ED95D00752DBE /* SketchType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SketchType.swift; sourceTree = "<group>"; };
+		5683460C2D9EDAAC00752DBE /* SketchMO+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SketchMO+CoreDataClass.swift"; sourceTree = "<group>"; };
+		5683460D2D9EDAAC00752DBE /* SketchMO+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SketchMO+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		568346112D9EE47000752DBE /* CameraPreviewTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreviewTabBar.swift; sourceTree = "<group>"; };
+		568346132D9EE4BA00752DBE /* ARDBarButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDBarButton.swift; sourceTree = "<group>"; };
+		568346152D9EF93100752DBE /* ToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsView.swift; sourceTree = "<group>"; };
+		568346172D9F9D6000752DBE /* GridControlsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridControlsView.swift; sourceTree = "<group>"; };
+		568346192D9FFBC000752DBE /* TopContolPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopContolPanel.swift; sourceTree = "<group>"; };
+		5683461C2DA01A8100752DBE /* ARDCanvasPreviewAssembler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDCanvasPreviewAssembler.swift; sourceTree = "<group>"; };
+		5683461D2DA01A8100752DBE /* ARDCanvasPreviewRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDCanvasPreviewRouter.swift; sourceTree = "<group>"; };
+		5683461E2DA01A8100752DBE /* ARDCanvasPreviewVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDCanvasPreviewVC.swift; sourceTree = "<group>"; };
+		5683461F2DA01A8100752DBE /* ARDCanvasPreviewVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDCanvasPreviewVM.swift; sourceTree = "<group>"; };
+		568346252DA0223800752DBE /* CanvasPreviewTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasPreviewTabBar.swift; sourceTree = "<group>"; };
+		568346272DA0243700752DBE /* CanvasTopControlPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasTopControlPanel.swift; sourceTree = "<group>"; };
+		5683462A2DA02B1D00752DBE /* ARDPreviewAssembler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDPreviewAssembler.swift; sourceTree = "<group>"; };
+		5683462B2DA02B1D00752DBE /* ARDPreviewRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDPreviewRouter.swift; sourceTree = "<group>"; };
+		5683462C2DA02B1D00752DBE /* ARDPreviewVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDPreviewVC.swift; sourceTree = "<group>"; };
+		5683462D2DA02B1D00752DBE /* ARDPreviewVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDPreviewVM.swift; sourceTree = "<group>"; };
+		56A20EFE2DA15AF500A73F3A /* SegmentControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentControl.swift; sourceTree = "<group>"; };
+		56A20F002DA1639400A73F3A /* FavoritePlaceholder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritePlaceholder.swift; sourceTree = "<group>"; };
+		56A20F032DA17A4A00A73F3A /* ARDSettingsAssembler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDSettingsAssembler.swift; sourceTree = "<group>"; };
+		56A20F042DA17A4A00A73F3A /* ARDSettingsRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDSettingsRouter.swift; sourceTree = "<group>"; };
+		56A20F052DA17A4A00A73F3A /* ARDSettingsVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDSettingsVC.swift; sourceTree = "<group>"; };
+		56A20F062DA17A4A00A73F3A /* ARDSettingsVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARDSettingsVM.swift; sourceTree = "<group>"; };
+		56A20F0C2DA17A8400A73F3A /* SettingsCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsCell.swift; sourceTree = "<group>"; };
+		56A20F0E2DA17AE700A73F3A /* SettingsItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsItem.swift; sourceTree = "<group>"; };
+		56A20F102DA1832B00A73F3A /* AppConstance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConstance.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		568344A32D9D5F2200752DBE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				568344EE2D9D725100752DBE /* SnapKit in Frameworks */,
+				568369D82DA3CDAD008516A9 /* ApphudSDK in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		561C5C0A2DA26358004D8A2F /* PWService */ = {
+			isa = PBXGroup;
+			children = (
+				561C5C0B2DA26369004D8A2F /* PWService.swift */,
+				561C5C0D2DA2637A004D8A2F /* RemoteConfig.swift */,
+			);
+			path = PWService;
+			sourceTree = "<group>";
+		};
+		561C5C0F2DA2639B004D8A2F /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				561C5C1F2DA26CDB004D8A2F /* VCs */,
+				561C5C182DA263FE004D8A2F /* Views */,
+				561C5C102DA263C1004D8A2F /* ARDOnboardingAssembler.swift */,
+				561C5C112DA263C1004D8A2F /* ARDOnboardingRouter.swift */,
+				561C5C122DA263C1004D8A2F /* ARDOnboardingVC.swift */,
+				561C5C132DA263C1004D8A2F /* ARDOnboardingVM.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		561C5C182DA263FE004D8A2F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				561C5C192DA26411004D8A2F /* ARDPageControl.swift */,
+				561C5C1B2DA264A6004D8A2F /* ARDOnboardingButton.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		561C5C1F2DA26CDB004D8A2F /* VCs */ = {
+			isa = PBXGroup;
+			children = (
+				561C5C1D2DA26CC0004D8A2F /* OB1.swift */,
+				561C5C202DA26E9D004D8A2F /* OB2.swift */,
+				561C5C222DA26EBB004D8A2F /* OB3.swift */,
+			);
+			path = VCs;
+			sourceTree = "<group>";
+		};
+		561C5C242DA2AD4C004D8A2F /* Paywall */ = {
+			isa = PBXGroup;
+			children = (
+				561C5C2D2DA2AF22004D8A2F /* Views */,
+				561C5C252DA2AD60004D8A2F /* ARDPaywallAssembler.swift */,
+				561C5C262DA2AD60004D8A2F /* ARDPaywallRouter.swift */,
+				561C5C272DA2AD60004D8A2F /* ARDPaywallVC.swift */,
+				561C5C282DA2AD60004D8A2F /* ARDPaywallVM.swift */,
+			);
+			path = Paywall;
+			sourceTree = "<group>";
+		};
+		561C5C2D2DA2AF22004D8A2F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				561C5C2E2DA2AF3F004D8A2F /* ARDPaywallSwitch.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		561C5C302DA2B4D8004D8A2F /* ParametrsKeeper */ = {
+			isa = PBXGroup;
+			children = (
+				561C5C312DA2B4E8004D8A2F /* ParametrsKeeper.swift */,
+			);
+			path = ParametrsKeeper;
+			sourceTree = "<group>";
+		};
+		5683449D2D9D5F2200752DBE = {
+			isa = PBXGroup;
+			children = (
+				568344C92D9D5F9E00752DBE /* ARDrawing2 */,
+				568344A72D9D5F2200752DBE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		568344A72D9D5F2200752DBE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				568344A62D9D5F2200752DBE /* ARDrawing2.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		568344C92D9D5F9E00752DBE /* ARDrawing2 */ = {
+			isa = PBXGroup;
+			children = (
+				568344D22D9D5FA600752DBE /* App */,
+				568344F22D9D744200752DBE /* Extensions */,
+				568345D42D9D9F2D00752DBE /* Models */,
+				568344D42D9D5FB800752DBE /* Modules */,
+				568344D32D9D5FAE00752DBE /* Resources */,
+				568344E22D9D6FF300752DBE /* Services */,
+			);
+			path = ARDrawing2;
+			sourceTree = "<group>";
+		};
+		568344D22D9D5FA600752DBE /* App */ = {
+			isa = PBXGroup;
+			children = (
+				568344C72D9D5F9E00752DBE /* SceneDelegate.swift */,
+				568344C12D9D5F9E00752DBE /* AppDelegate.swift */,
+				568344E02D9D6D2600752DBE /* AppRouter.swift */,
+				56A20F102DA1832B00A73F3A /* AppConstance.swift */,
+				568344C42D9D5F9E00752DBE /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		568344D32D9D5FAE00752DBE /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				568345C92D9D892600752DBE /* Localizable */,
+				568344D52D9D622900752DBE /* Fonts */,
+				568344C32D9D5F9E00752DBE /* Assets.xcassets */,
+				568344C62D9D5F9E00752DBE /* LaunchScreen.storyboard */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		568344D42D9D5FB800752DBE /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				561C5C242DA2AD4C004D8A2F /* Paywall */,
+				561C5C0F2DA2639B004D8A2F /* Onboarding */,
+				56A20F022DA17A3600A73F3A /* Settings */,
+				568346292DA02B0500752DBE /* Preview */,
+				5683461B2DA01A5A00752DBE /* Canvas */,
+				568345FD2D9EB6A200752DBE /* Camera */,
+				568345B82D9D88AC00752DBE /* Sketches */,
+				568345AF2D9D888800752DBE /* Favorites */,
+				568344E32D9D71FA00752DBE /* TabBar */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		568344D52D9D622900752DBE /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				568344D62D9D623400752DBE /* Epilogue-Bold.ttf */,
+				568344D72D9D623400752DBE /* Epilogue-Medium.ttf */,
+				568344D82D9D623400752DBE /* Epilogue-Regular.ttf */,
+				568344D92D9D623400752DBE /* Epilogue-SemiBold.ttf */,
+				568344DE2D9D625200752DBE /* UIFont.swift */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		568344E22D9D6FF300752DBE /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				561C5C302DA2B4D8004D8A2F /* ParametrsKeeper */,
+				561C5C0A2DA26358004D8A2F /* PWService */,
+				568345FA2D9EB3AE00752DBE /* Worker */,
+				568345F72D9EB35400752DBE /* ImagesStorage */,
+				568345DD2D9EA13F00752DBE /* CoreData */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		568344E32D9D71FA00752DBE /* TabBar */ = {
+			isa = PBXGroup;
+			children = (
+				568344EF2D9D728E00752DBE /* Views */,
+				568344E42D9D721500752DBE /* ARDTabBarAssembler.swift */,
+				568344E52D9D721500752DBE /* ARDTabBarRouter.swift */,
+				568344E62D9D721500752DBE /* ARDTabBarVC.swift */,
+				568344E72D9D721500752DBE /* ARDTabBarVM.swift */,
+			);
+			path = TabBar;
+			sourceTree = "<group>";
+		};
+		568344EF2D9D728E00752DBE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				568344F02D9D72A100752DBE /* ARDCustomTabBar.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		568344F22D9D744200752DBE /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				568344F32D9D745100752DBE /* Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		568345AF2D9D888800752DBE /* Favorites */ = {
+			isa = PBXGroup;
+			children = (
+				56A20EFB2DA15AD400A73F3A /* Views */,
+				568345C12D9D88E800752DBE /* ARDFavoritesAssembler.swift */,
+				568345C22D9D88E800752DBE /* ARDFavoritesRouter.swift */,
+				568345C32D9D88E800752DBE /* ARDFavoritesVC.swift */,
+				568345C42D9D88E800752DBE /* ARDFavoritesVM.swift */,
+			);
+			path = Favorites;
+			sourceTree = "<group>";
+		};
+		568345B82D9D88AC00752DBE /* Sketches */ = {
+			isa = PBXGroup;
+			children = (
+				568345CF2D9D9C9E00752DBE /* Views */,
+				568345B92D9D88D100752DBE /* ARDSketchesAssembler.swift */,
+				568345BA2D9D88D100752DBE /* ARDSketchesRouter.swift */,
+				568345BB2D9D88D100752DBE /* ARDSketchesVC.swift */,
+				568345BC2D9D88D100752DBE /* ARDSketchesVM.swift */,
+			);
+			path = Sketches;
+			sourceTree = "<group>";
+		};
+		568345C92D9D892600752DBE /* Localizable */ = {
+			isa = PBXGroup;
+			children = (
+				568345CA2D9D893900752DBE /* Localizable.strings */,
+				568345CD2D9D895100752DBE /* Localizable.swift */,
+			);
+			path = Localizable;
+			sourceTree = "<group>";
+		};
+		568345CF2D9D9C9E00752DBE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				568345D02D9D9CD200752DBE /* CategoriesView.swift */,
+				568345D22D9D9D7200752DBE /* CategoriesViewCell.swift */,
+				568345DB2D9E8BE300752DBE /* SketchCell.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		568345D42D9D9F2D00752DBE /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				568345D52D9D9F6200752DBE /* SketchCategory.swift */,
+				568345D92D9E6BBC00752DBE /* DrawDuration.swift */,
+				568345D72D9E586200752DBE /* Sketch.swift */,
+				56A20F0E2DA17AE700A73F3A /* SettingsItem.swift */,
+				568346062D9ED95D00752DBE /* SketchType.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		568345DD2D9EA13F00752DBE /* CoreData */ = {
+			isa = PBXGroup;
+			children = (
+				568345DE2D9EA14800752DBE /* MO */,
+				568344C22D9D5F9E00752DBE /* ARDrawing2.xcdatamodeld */,
+				568345E72D9EA2AB00752DBE /* CoreDataService.swift */,
+				568345F52D9EB2E800752DBE /* SketchesStorage.swift */,
+			);
+			path = CoreData;
+			sourceTree = "<group>";
+		};
+		568345DE2D9EA14800752DBE /* MO */ = {
+			isa = PBXGroup;
+			children = (
+				5683460C2D9EDAAC00752DBE /* SketchMO+CoreDataClass.swift */,
+				5683460D2D9EDAAC00752DBE /* SketchMO+CoreDataProperties.swift */,
+			);
+			path = MO;
+			sourceTree = "<group>";
+		};
+		568345F72D9EB35400752DBE /* ImagesStorage */ = {
+			isa = PBXGroup;
+			children = (
+				568345F82D9EB37A00752DBE /* ImagesStorage.swift */,
+			);
+			path = ImagesStorage;
+			sourceTree = "<group>";
+		};
+		568345FA2D9EB3AE00752DBE /* Worker */ = {
+			isa = PBXGroup;
+			children = (
+				568345FB2D9EB3C100752DBE /* SketchesWorker.swift */,
+			);
+			path = Worker;
+			sourceTree = "<group>";
+		};
+		568345FD2D9EB6A200752DBE /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				568346102D9EE44400752DBE /* Views */,
+				568345FE2D9EB6BE00752DBE /* ARDCameraPreviewAssembler.swift */,
+				568345FF2D9EB6BE00752DBE /* ARDCameraPreviewRouter.swift */,
+				568346002D9EB6BE00752DBE /* ARDCameraPreviewVC.swift */,
+				568346012D9EB6BE00752DBE /* ARDCameraPreviewVM.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		568346102D9EE44400752DBE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				568346112D9EE47000752DBE /* CameraPreviewTabBar.swift */,
+				568346132D9EE4BA00752DBE /* ARDBarButton.swift */,
+				568346172D9F9D6000752DBE /* GridControlsView.swift */,
+				568346152D9EF93100752DBE /* ToolsView.swift */,
+				568346192D9FFBC000752DBE /* TopContolPanel.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5683461B2DA01A5A00752DBE /* Canvas */ = {
+			isa = PBXGroup;
+			children = (
+				568346242DA0221500752DBE /* Views */,
+				5683461C2DA01A8100752DBE /* ARDCanvasPreviewAssembler.swift */,
+				5683461D2DA01A8100752DBE /* ARDCanvasPreviewRouter.swift */,
+				5683461E2DA01A8100752DBE /* ARDCanvasPreviewVC.swift */,
+				5683461F2DA01A8100752DBE /* ARDCanvasPreviewVM.swift */,
+			);
+			path = Canvas;
+			sourceTree = "<group>";
+		};
+		568346242DA0221500752DBE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				568346252DA0223800752DBE /* CanvasPreviewTabBar.swift */,
+				568346272DA0243700752DBE /* CanvasTopControlPanel.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		568346292DA02B0500752DBE /* Preview */ = {
+			isa = PBXGroup;
+			children = (
+				5683462A2DA02B1D00752DBE /* ARDPreviewAssembler.swift */,
+				5683462B2DA02B1D00752DBE /* ARDPreviewRouter.swift */,
+				5683462C2DA02B1D00752DBE /* ARDPreviewVC.swift */,
+				5683462D2DA02B1D00752DBE /* ARDPreviewVM.swift */,
+			);
+			path = Preview;
+			sourceTree = "<group>";
+		};
+		56A20EFB2DA15AD400A73F3A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				56A20EFE2DA15AF500A73F3A /* SegmentControl.swift */,
+				56A20F002DA1639400A73F3A /* FavoritePlaceholder.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		56A20F022DA17A3600A73F3A /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				56A20F0B2DA17A7B00A73F3A /* Views */,
+				56A20F032DA17A4A00A73F3A /* ARDSettingsAssembler.swift */,
+				56A20F042DA17A4A00A73F3A /* ARDSettingsRouter.swift */,
+				56A20F052DA17A4A00A73F3A /* ARDSettingsVC.swift */,
+				56A20F062DA17A4A00A73F3A /* ARDSettingsVM.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		56A20F0B2DA17A7B00A73F3A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				56A20F0C2DA17A8400A73F3A /* SettingsCell.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		568344A52D9D5F2200752DBE /* ARDrawing2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 568344BC2D9D5F2400752DBE /* Build configuration list for PBXNativeTarget "ARDrawing2" */;
+			buildPhases = (
+				568344A22D9D5F2200752DBE /* Sources */,
+				568344A32D9D5F2200752DBE /* Frameworks */,
+				568344A42D9D5F2200752DBE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ARDrawing2;
+			packageProductDependencies = (
+				568344ED2D9D725100752DBE /* SnapKit */,
+				568369D72DA3CDAD008516A9 /* ApphudSDK */,
+			);
+			productName = ARDrawing2;
+			productReference = 568344A62D9D5F2200752DBE /* ARDrawing2.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5683449E2D9D5F2200752DBE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					568344A52D9D5F2200752DBE = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = 568344A12D9D5F2200752DBE /* Build configuration list for PBXProject "ARDrawing2" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5683449D2D9D5F2200752DBE;
+			packageReferences = (
+				568344EC2D9D725100752DBE /* XCRemoteSwiftPackageReference "SnapKit" */,
+				568369D62DA3CDAD008516A9 /* XCRemoteSwiftPackageReference "ApphudSDK" */,
+			);
+			productRefGroup = 568344A72D9D5F2200752DBE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				568344A52D9D5F2200752DBE /* ARDrawing2 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		568344A42D9D5F2200752DBE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				568344CB2D9D5F9E00752DBE /* Assets.xcassets in Resources */,
+				568344DA2D9D623400752DBE /* Epilogue-Bold.ttf in Resources */,
+				568344DB2D9D623400752DBE /* Epilogue-Medium.ttf in Resources */,
+				568345CC2D9D893900752DBE /* Localizable.strings in Resources */,
+				568344DC2D9D623400752DBE /* Epilogue-Regular.ttf in Resources */,
+				568344DD2D9D623400752DBE /* Epilogue-SemiBold.ttf in Resources */,
+				568344CD2D9D5F9E00752DBE /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		568344A22D9D5F2200752DBE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				568344E82D9D721500752DBE /* ARDTabBarRouter.swift in Sources */,
+				568345F62D9EB2E800752DBE /* SketchesStorage.swift in Sources */,
+				568345CE2D9D895100752DBE /* Localizable.swift in Sources */,
+				568344F12D9D72A100752DBE /* ARDCustomTabBar.swift in Sources */,
+				568344E92D9D721500752DBE /* ARDTabBarAssembler.swift in Sources */,
+				568345BD2D9D88D100752DBE /* ARDSketchesVM.swift in Sources */,
+				568346262DA0223800752DBE /* CanvasPreviewTabBar.swift in Sources */,
+				568346022D9EB6BE00752DBE /* ARDCameraPreviewRouter.swift in Sources */,
+				568346032D9EB6BE00752DBE /* ARDCameraPreviewVC.swift in Sources */,
+				568346042D9EB6BE00752DBE /* ARDCameraPreviewAssembler.swift in Sources */,
+				568346052D9EB6BE00752DBE /* ARDCameraPreviewVM.swift in Sources */,
+				568345BE2D9D88D100752DBE /* ARDSketchesVC.swift in Sources */,
+				568345F92D9EB37A00752DBE /* ImagesStorage.swift in Sources */,
+				561C5C322DA2B4E8004D8A2F /* ParametrsKeeper.swift in Sources */,
+				5683460E2D9EDAAC00752DBE /* SketchMO+CoreDataClass.swift in Sources */,
+				561C5C142DA263C1004D8A2F /* ARDOnboardingAssembler.swift in Sources */,
+				561C5C152DA263C1004D8A2F /* ARDOnboardingVC.swift in Sources */,
+				561C5C162DA263C1004D8A2F /* ARDOnboardingRouter.swift in Sources */,
+				561C5C172DA263C1004D8A2F /* ARDOnboardingVM.swift in Sources */,
+				56A20F112DA1832B00A73F3A /* AppConstance.swift in Sources */,
+				5683460F2D9EDAAC00752DBE /* SketchMO+CoreDataProperties.swift in Sources */,
+				561C5C1A2DA26411004D8A2F /* ARDPageControl.swift in Sources */,
+				568346162D9EF93100752DBE /* ToolsView.swift in Sources */,
+				568345BF2D9D88D100752DBE /* ARDSketchesAssembler.swift in Sources */,
+				568346142D9EE4BA00752DBE /* ARDBarButton.swift in Sources */,
+				568345C02D9D88D100752DBE /* ARDSketchesRouter.swift in Sources */,
+				568345D12D9D9CD200752DBE /* CategoriesView.swift in Sources */,
+				568345D82D9E586200752DBE /* Sketch.swift in Sources */,
+				568344EA2D9D721500752DBE /* ARDTabBarVC.swift in Sources */,
+				568346282DA0243700752DBE /* CanvasTopControlPanel.swift in Sources */,
+				561C5C0C2DA26369004D8A2F /* PWService.swift in Sources */,
+				5683462E2DA02B1D00752DBE /* ARDPreviewAssembler.swift in Sources */,
+				561C5C1C2DA264A6004D8A2F /* ARDOnboardingButton.swift in Sources */,
+				561C5C2F2DA2AF3F004D8A2F /* ARDPaywallSwitch.swift in Sources */,
+				5683462F2DA02B1D00752DBE /* ARDPreviewRouter.swift in Sources */,
+				568346302DA02B1D00752DBE /* ARDPreviewVC.swift in Sources */,
+				561C5C1E2DA26CC0004D8A2F /* OB1.swift in Sources */,
+				568346312DA02B1D00752DBE /* ARDPreviewVM.swift in Sources */,
+				568345D32D9D9D7200752DBE /* CategoriesViewCell.swift in Sources */,
+				568345C52D9D88E800752DBE /* ARDFavoritesVM.swift in Sources */,
+				561C5C292DA2AD60004D8A2F /* ARDPaywallAssembler.swift in Sources */,
+				561C5C2A2DA2AD60004D8A2F /* ARDPaywallVC.swift in Sources */,
+				561C5C2B2DA2AD60004D8A2F /* ARDPaywallVM.swift in Sources */,
+				561C5C2C2DA2AD60004D8A2F /* ARDPaywallRouter.swift in Sources */,
+				56A20F0F2DA17AE700A73F3A /* SettingsItem.swift in Sources */,
+				568345C62D9D88E800752DBE /* ARDFavoritesAssembler.swift in Sources */,
+				568346072D9ED95D00752DBE /* SketchType.swift in Sources */,
+				5683461A2D9FFBC000752DBE /* TopContolPanel.swift in Sources */,
+				568345FC2D9EB3C100752DBE /* SketchesWorker.swift in Sources */,
+				568346182D9F9D6000752DBE /* GridControlsView.swift in Sources */,
+				568345C72D9D88E800752DBE /* ARDFavoritesVC.swift in Sources */,
+				568345C82D9D88E800752DBE /* ARDFavoritesRouter.swift in Sources */,
+				568344EB2D9D721500752DBE /* ARDTabBarVM.swift in Sources */,
+				568344CE2D9D5F9E00752DBE /* AppDelegate.swift in Sources */,
+				561C5C232DA26EBB004D8A2F /* OB3.swift in Sources */,
+				568345DA2D9E6BBC00752DBE /* DrawDuration.swift in Sources */,
+				568344CF2D9D5F9E00752DBE /* ARDrawing2.xcdatamodeld in Sources */,
+				56A20EFF2DA15AF500A73F3A /* SegmentControl.swift in Sources */,
+				568345E82D9EA2AB00752DBE /* CoreDataService.swift in Sources */,
+				568344F42D9D745100752DBE /* Extensions.swift in Sources */,
+				56A20F072DA17A4A00A73F3A /* ARDSettingsAssembler.swift in Sources */,
+				56A20F082DA17A4A00A73F3A /* ARDSettingsVM.swift in Sources */,
+				56A20F092DA17A4A00A73F3A /* ARDSettingsVC.swift in Sources */,
+				56A20F0A2DA17A4A00A73F3A /* ARDSettingsRouter.swift in Sources */,
+				568345DC2D9E8BE300752DBE /* SketchCell.swift in Sources */,
+				568346122D9EE47000752DBE /* CameraPreviewTabBar.swift in Sources */,
+				568344E12D9D6D2600752DBE /* AppRouter.swift in Sources */,
+				568344D02D9D5F9E00752DBE /* SceneDelegate.swift in Sources */,
+				568346202DA01A8100752DBE /* ARDCanvasPreviewAssembler.swift in Sources */,
+				561C5C212DA26E9D004D8A2F /* OB2.swift in Sources */,
+				561C5C0E2DA2637A004D8A2F /* RemoteConfig.swift in Sources */,
+				568346212DA01A8100752DBE /* ARDCanvasPreviewVM.swift in Sources */,
+				56A20F012DA1639400A73F3A /* FavoritePlaceholder.swift in Sources */,
+				568346222DA01A8100752DBE /* ARDCanvasPreviewVC.swift in Sources */,
+				568346232DA01A8100752DBE /* ARDCanvasPreviewRouter.swift in Sources */,
+				56A20F0D2DA17A8400A73F3A /* SettingsCell.swift in Sources */,
+				568345D62D9D9F6200752DBE /* SketchCategory.swift in Sources */,
+				568344DF2D9D625200752DBE /* UIFont.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		568344C62D9D5F9E00752DBE /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				568344C52D9D5F9E00752DBE /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		568345CA2D9D893900752DBE /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				568345CB2D9D893900752DBE /* en */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		568344BD2D9D5F2400752DBE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ARDrawing2/App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "AR Drawing";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera helps project images onto paper for easy drawing. Please allow access to get started";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "We need access to save images to your photo library";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "The app needs access to your Photo Gallery to choose and upload photos for draw through camera";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ardrawing;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		568344BE2D9D5F2400752DBE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ARDrawing2/App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "AR Drawing";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera helps project images onto paper for easy drawing. Please allow access to get started";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "We need access to save images to your photo library";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "The app needs access to your Photo Gallery to choose and upload photos for draw through camera";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ardrawing;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		568344BF2D9D5F2400752DBE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		568344C02D9D5F2400752DBE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		568344A12D9D5F2200752DBE /* Build configuration list for PBXProject "ARDrawing2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				568344BF2D9D5F2400752DBE /* Debug */,
+				568344C02D9D5F2400752DBE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		568344BC2D9D5F2400752DBE /* Build configuration list for PBXNativeTarget "ARDrawing2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				568344BD2D9D5F2400752DBE /* Debug */,
+				568344BE2D9D5F2400752DBE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		568344EC2D9D725100752DBE /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+		568369D62DA3CDAD008516A9 /* XCRemoteSwiftPackageReference "ApphudSDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apphud/ApphudSDK";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.6.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		568344ED2D9D725100752DBE /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 568344EC2D9D725100752DBE /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+		568369D72DA3CDAD008516A9 /* ApphudSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 568369D62DA3CDAD008516A9 /* XCRemoteSwiftPackageReference "ApphudSDK" */;
+			productName = ApphudSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		568344C22D9D5F9E00752DBE /* ARDrawing2.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				568344CA2D9D5F9E00752DBE /* ARDrawing2.xcdatamodel */,
+			);
+			currentVersion = 568344CA2D9D5F9E00752DBE /* ARDrawing2.xcdatamodel */;
+			path = ARDrawing2.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 5683449E2D9D5F2200752DBE /* Project object */;
+}

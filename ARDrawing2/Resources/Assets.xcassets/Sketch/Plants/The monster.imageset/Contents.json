@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "The monster.pdf",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

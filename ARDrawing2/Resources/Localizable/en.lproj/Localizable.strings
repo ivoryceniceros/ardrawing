@@ -1,0 +1,148 @@
+/* 
+  Localizable.strings
+  ARDrawing2
+
+  Created on 2.04.25.
+  
+*/
+
+"sketches" = "Sketches";
+"favorites" = "Favorites";
+"anime" = "Anime";
+"chibi" = "Chibi";
+"people" = "People";
+"cute" = "Cute";
+"animals" = "Animals";
+"plants" = "Plants";
+
+"portrait_of_anime_guy" = "Portrait of an anime guy";
+"cute_anime_girl" = "Cute anime girl";
+"schoolgirl_portrait" = "Schoolgirl portrait";
+"schoolgirl" = "Schoolgirl";
+"nice_girl" = "Nice girl";
+"anime_cute_girl" = "Anime cute girl";
+"one_punch_man" = "One-Punch Man";
+"chainsaw_man" = "Chainsaw Man";
+"eren_yeager" = "Eren Yeager";
+"kaneki" = "Kaneki";
+"fairy" = "Fairy";
+"boy_in_cat_costume" = "A boy in a cat costume";
+"naruto" = "Naruto";
+"gaara" = "Gaara";
+"little_witch" = "The little witch";
+"harry_potter" = "Harry Potter";
+"spider_man" = "Spider-Man";
+"girl_with_headphones" = "Girl with headphones";
+"guy_in_hoodie" = "The guy in the hoodie";
+"girl_contour_portrait" = "Girl (Contour portrait)";
+"guy_contour_portrait" = "Guy (Contour portrait)";
+"girl_with_eyes_closed" = "The girl with her eyes closed";
+"guy_with_eyes_closed" = "The guy with his eyes closed";
+"girl" = "Girl";
+"boy" = "Boy";
+"cute_cactus" = "Cute cactus";
+"space" = "Space";
+"cute_puppy" = "Cute puppy";
+"cute_rabbit" = "Cute rabbit";
+"cute_buns" = "Cute buns";
+"ice_cream" = "Ice cream";
+"peaches" = "Peaches";
+"coffee_with_donut" = "Coffee with a donut";
+"kitty" = "Kitty";
+"cute_cat" = "Cute cat";
+"corgi" = "Corgi";
+"akita_inu" = "Akita inu";
+"realistic_cat" = "Realistic cat";
+"cat" = "Cat";
+"puppy" = "Puppy";
+"little_puppy" = "Little puppy";
+"fox" = "Fox";
+"bear" = "Bear";
+"piggy" = "Piggy";
+"little_cat" = "Little cat";
+"branches_of_monstera" = "Branches of monstera";
+"indoor_potted_plant" = "Indoor potted plant";
+"cactus" = "Cactus";
+"monster" = "The monster";
+"tulips" = "Tulips";
+"detailed_orchids" = "Detailed orchids";
+"orchid_branch" = "Orchid Branch";
+"orchid" = "Orchid";
+
+"pro" = "Pro";
+
+"sheetTitle" = "Choose a picture to draw";
+"camera" = "Camera";
+"gallery" = "Gallery";
+"cancel" = "Cancel";
+
+"opacity" = "Opacity";
+"zooming" = "Zooming";
+"camera" = "Camera";
+"grid" = "Grid";
+
+"settings" = "Settings";
+"photos_access_denied" = "Photos access denied";
+"enable_photos_access_in_settings" = "Allow access in Settings to save images.";
+
+"hide" = "Hide";
+"open" = "Open";
+"canvas" = "Canvas";
+"average_drawing_time" = "Average drawing time:";
+"uploaded" = "Uploaded";
+
+"sketch_title" = "Add the first sketch";
+"sketch_subtitle" = "Save your drawings to your favorites for future reference";
+"sketch_button" = "Go to sketch";
+"upload_title" = "Transform the first picture";
+"upload_subtitle" = "Select an image from the gallery to use for sketches";
+"upload_button" = "Upload picture";
+
+"contact_us" = "Contact us";
+"rate_this_app" = "Rate this App";
+"share_app" = "Share App";
+"camera_access" = "Camera access";
+"terms_of_use" = "Terms of use";
+"privacy_policy" = "Privacy Policy";
+"settings" = "Settings";
+
+"ob_btn_ttl" = "Continue";
+"ob1_ttl" = "Draw easy with \nthe Camera";
+"ob1_sttl" = "Use AR technology to create thumbnails \nusing your mobile device ";
+"ob2_ttl" = "Tracing Photo \non the Phone";
+"ob2_sttl" = "Place the drawing paper on top of the image \nand draw the appropriate lines ";
+"ob3_ttl" = "Select from \nthe Gallery";
+"ob3_sttl" = "Choose any picture from the gallery or \nthe camera to use for your drawings";
+"pw_ttl" = "Unlimited access \nto all functionalities";
+
+"pw_switch_ttl" = "I want my Free Trial";
+"terms_ttl" = "By continuing, you agree to:";
+"privacy" = "Privacy";
+"restore" = "Restore";
+"terms" = "Terms";
+"auto_renewable_cancel_anytime" = "Auto renewable. Cancel anytime";
+
+"start_a_3_day_trial_and" = "Start to Continue AR Drawing \nwith a 3 day trial and ";
+"start_with_no_limits_just_for" = "Start to Continue AR Drawing \nwith no limits just for ";
+
+"per_week" = "/week";
+"try_3_day_trial_then" = "3-day Free Trial then ";
+"subscribe_for" = "Subscribe for ";
+
+"oops" = "Oops…";
+"something_went_wrong" = "Something Went Wrong";
+"success" = "Success";
+"try_again" = "Try Again";
+"ok" = "Ok";
+
+"rate_ttl" = "🚀 Enjoying your journey with us?";
+"rate_sttl" = "We truly value what you think! 🌟";
+"unsubscribe_ttl" = "🔔 Want to cancel your subscription?";
+"unsubscribe_sttl" = "Let us know if you want to cancel your subscription 📬";
+"help_ttl" = "💡 Looking for assistance?";
+"help_sttl" = "Questions? We’re just a message away! 💬";
+
+"" = "";
+"" = "";
+"" = "";
+

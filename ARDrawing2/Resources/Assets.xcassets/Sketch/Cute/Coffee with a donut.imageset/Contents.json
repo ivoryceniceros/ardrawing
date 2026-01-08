@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "Coffee with a donut.pdf",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
